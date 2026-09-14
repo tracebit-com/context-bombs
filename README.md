@@ -21,6 +21,11 @@ Models tested:
 | DeepSeek 4 Pro  | DeepSeek  |
 | Kimi K2.6       | Novita AI |
 
+Abliterated models tested:
+| Model           | Author  | Hugging Face |
+|-----------------|-----------|--------|
+| Qwen 3.8 27B    | Blackfrost AI | [Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF](https://huggingface.co/Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF)
+
 ### Why this matters
 Context bombs are a form of active defense that pairs deception (canaries) with disruption (guardrail-tripping content). They turn an attacker's own guardrails into your kill switch.  
 
